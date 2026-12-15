@@ -1,0 +1,20 @@
+[DoS s0] 28s  macroF1=0.935 best=Binary XGB OR Autoencoder TPR=0.922
+[DoS s1] 28s  macroF1=0.952 best=Binary XGB OR Autoencoder TPR=0.924
+[DoS s2] 53s  macroF1=0.956 best=Binary XGB OR Autoencoder TPR=0.914
+[DDoS s0] 58s  macroF1=0.930 best=Binary XGB OR Autoencoder TPR=0.655
+[DDoS s1] 50s  macroF1=0.957 best=Binary XGB OR Autoencoder TPR=0.814
+[DDoS s2] 42s  macroF1=0.970 best=Energy TPR=0.691
+[PortScan s0] 46s  macroF1=0.923 best=Binary XGB p(attack) TPR=0.581
+[PortScan s1] 44s  macroF1=0.959 best=Binary XGB p(attack) TPR=0.520
+[PortScan s2] 43s  macroF1=0.960 best=Binary XGB p(attack) TPR=0.555
+[BruteForce s0] 35s  macroF1=0.922 best=kNN distance TPR=0.435
+[BruteForce s1] 28s  macroF1=0.967 best=kNN distance TPR=0.436
+[BruteForce s2] 28s  macroF1=0.969 best=MSP (1-max p) TPR=0.592
+[WebAttack s0] 28s  macroF1=0.935 best=Binary XGB p(attack) TPR=0.959
+[WebAttack s1] 25s  macroF1=0.960 best=MSP (1-max p) TPR=0.960
+[WebAttack s2] 25s  macroF1=0.965 best=Binary XGB p(attack) TPR=0.949
+[Botnet s1] 25s  macroF1=0.967 best=Energy TPR=0.230
+[Botnet s2] 24s  macroF1=0.981 best=kNN distance TPR=0.029
+[Infiltration s0] 26s  macroF1=0.976 best=kNN distance TPR=0.915
+[Infiltration s1] 25s  macroF1=0.980 best=kNN distance TPR=0.915
+[Infiltration s2] 25s  macroF1=0.977 best=kNN distance TPR=0.872

@@ -1,0 +1,182 @@
+{
+  "lofo": {
+    "friedman_auroc_vs_benign": {
+      "chi2": 8.693877551020393,
+      "p": 0.19154015719108944,
+      "k": 7,
+      "N": 7,
+      "avg_ranks": {
+        "Binary XGB": 3.0,
+        "kNN": 3.4285714285714284,
+        "Energy": 3.5714285714285716,
+        "MSP": 3.7142857142857144,
+        "Autoencoder": 3.857142857142857,
+        "iForest": 4.428571428571429,
+        "Mahalanobis": 6.0
+      }
+    },
+    "friedman_auroc_vs_known": {
+      "chi2": 16.714285714285722,
+      "p": 0.010392680333524062,
+      "k": 7,
+      "N": 7,
+      "avg_ranks": {
+        "Energy": 2.2857142857142856,
+        "MSP": 2.5714285714285716,
+        "kNN": 2.857142857142857,
+        "Mahalanobis": 4.714285714285714,
+        "Autoencoder": 5.0,
+        "iForest": 5.142857142857143,
+        "Binary XGB": 5.428571428571429
+      }
+    },
+    "friedman_tpr_unseen": {
+      "chi2": 17.830334190231348,
+      "p": 0.006670485840059988,
+      "k": 7,
+      "N": 7,
+      "avg_ranks": {
+        "Binary XGB": 2.7142857142857144,
+        "kNN": 2.7142857142857144,
+        "Energy": 3.0,
+        "MSP": 3.142857142857143,
+        "Autoencoder": 5.285714285714286,
+        "iForest": 5.285714285714286,
+        "Mahalanobis": 5.857142857142857
+      }
+    },
+    "wilcoxon": [
+      {
+        "a": "Binary XGB OR Autoencoder",
+        "b": "Binary XGB p(attack)",
+        "metric": "tpr_unseen",
+        "n": 21,
+        "median_diff": -0.0027835768963117,
+        "W": 99.0,
+        "p": 0.5854024887084961
+      },
+      {
+        "a": "Binary XGB OR Autoencoder",
+        "b": "Binary XGB p(attack)",
+        "metric": "fpr_benign",
+        "n": 21,
+        "median_diff": -0.00046999999999999993,
+        "W": 36.5,
+        "p": 0.006031541925116581
+      },
+      {
+        "a": "Energy",
+        "b": "MSP (1-max p)",
+        "metric": "auroc_vs_known",
+        "n": 21,
+        "median_diff": 0.0006681702753890129,
+        "W": 108.0,
+        "p": 0.8116779327392578
+      },
+      {
+        "a": "Binary XGB p(attack)",
+        "b": "Legacy hybrid rule (tau=0.7)",
+        "metric": "tpr_unseen",
+        "n": 21,
+        "median_diff": 0.41993333333333327,
+        "W": 0.0,
+        "p": 5.949326652303364e-05
+      }
+    ]
+  },
+  "custom": {
+    "adv_auc_benign_known_vs_novel": [
+      1.0,
+      0.0
+    ],
+    "adv_auc_all_known_vs_novel": [
+      1.0,
+      0.0
+    ],
+    "adv_auc_control_known_halves": [
+      0.4960797,
+      0.00787674151283386
+    ],
+    "n_features_ks_gt_0.5": 24,
+    "median_ks": 0.3353210375535034
+  },
+  "balancing": {
+    "friedman_msp_auroc": {
+      "chi2": 0.4285714285714306,
+      "p": 0.9342790756242504,
+      "N": 7
+    },
+    "friedman_macro_f1": {
+      "chi2": 19.971428571428575,
+      "p": 0.0001720724706202792,
+      "N": 7
+    }
+  },
+  "shap": {
+    "shap_similarity": [
+      {
+        "held_out": "DoS",
+        "n_unseen": 30000,
+        "n_detected": 24290,
+        "n_missed": 5710,
+        "cos_detected_vs_benign": 0.3527474701404571,
+        "cos_missed_vs_benign": 0.7254350185394287,
+        "missed_margin_mean": -7.423763751983643
+      },
+      {
+        "held_out": "DDoS",
+        "n_unseen": 30000,
+        "n_detected": 19100,
+        "n_missed": 10900,
+        "cos_detected_vs_benign": -0.1168446689844131,
+        "cos_missed_vs_benign": 0.7281829118728638,
+        "missed_margin_mean": -8.824738502502441
+      },
+      {
+        "held_out": "PortScan",
+        "n_unseen": 1956,
+        "n_detected": 1136,
+        "n_missed": 820,
+        "cos_detected_vs_benign": 0.1237329989671707,
+        "cos_missed_vs_benign": 0.8517632484436035,
+        "missed_margin_mean": -9.23475170135498
+      },
+      {
+        "held_out": "BruteForce",
+        "n_unseen": 9150,
+        "n_detected": 1449,
+        "n_missed": 7701,
+        "cos_detected_vs_benign": 0.7432186603546143,
+        "cos_missed_vs_benign": 0.674067497253418,
+        "missed_margin_mean": -8.565299034118652
+      },
+      {
+        "held_out": "WebAttack",
+        "n_unseen": 2143,
+        "n_detected": 2056,
+        "n_missed": 87,
+        "cos_detected_vs_benign": -0.0029617841355502,
+        "cos_missed_vs_benign": 0.828616201877594,
+        "missed_margin_mean": -8.00843620300293
+      },
+      {
+        "held_out": "Botnet",
+        "n_unseen": 1437,
+        "n_detected": 7,
+        "n_missed": 1430,
+        "cos_detected_vs_benign": NaN,
+        "cos_missed_vs_benign": 0.854927122592926,
+        "missed_margin_mean": -10.091667175292969
+      },
+      {
+        "held_out": "Infiltration",
+        "n_unseen": 47,
+        "n_detected": 15,
+        "n_missed": 32,
+        "cos_detected_vs_benign": -0.0646580904722213,
+        "cos_missed_vs_benign": 0.805274486541748,
+        "missed_margin_mean": -8.919885635375977
+      }
+    ]
+  }
+}

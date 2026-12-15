@@ -1,0 +1,6 @@
+done CSRF
+done DDoS
+done LFI/RFI
+done SQLi
+done XSS
+{'adv_auc_benign_known_vs_novel': (1.0, 0.0), 'adv_auc_all_known_vs_novel': (1.0, 0.0), 'adv_auc_control_known_halves': (0.4960797, 0.00787674151283386), 'n_features_ks_gt_0.5': 24, 'median_ks': 0.3353210375535034}
