@@ -86,13 +86,7 @@ Approximate run times: LOFO about 40 s per run (21 runs). Balancing about 15 min
 
 `run_lofo.py` is resumable: finished runs in `results/lofo_runs.csv` are skipped.
 
-### 4. The manuscript
 
-No number in the paper is typed by hand. `src/make_tex.py` writes them as LaTeX macros (`paper/generated/numbers.tex`) and tables (`paper/generated/tab_*.tex`). If a result changes, rerun `analyze.py` and `make_tex.py`, then rebuild:
-
-```bash
-cd paper && latexmk -pdf main.tex
-```
 
 ## Notes and pitfalls
 
